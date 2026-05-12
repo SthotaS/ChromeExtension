@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Personal Focus",
+  "version": "1.0.0",
+  "description": "A personalized new tab dashboard with daily focus and distraction blocking",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "chrome_url_overrides": {
+    "newtab": "src/newtab/index.html"
+  },
+  "background": {
+    "service_worker": "src/background/serviceWorker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "src/newtab/index.html",
+    "default_title": "Personal Focus"
+  }
+}
